@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Pangan Pizza</title>
+	<meta name="description" content="Handcrafted, wood-fired pizzas made with farm-fresh ingredients. One-page static site.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+	<link rel="icon" href="https://fav.farm/🍕">
+</head>
+<body>
+	<header class="site-header">
+		<nav class="nav container">
+			<a class="logo" href="#home" aria-label="Pangan Pizza Home">Pangan<span>Pizza</span></a>
+			<button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰</button>
+			<ul class="nav__links" id="navLinks">
+				<li><a href="#menu">Menu</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#visit">Visit</a></li>
+				<li><a class="btn btn--primary" href="#order">Order Now</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main id="home">
+		<section class="hero" aria-label="Hero">
+			<div class="hero__bg" role="img" aria-label="Wood-fired pizza with basil"></div>
+			<div class="hero__content container">
+				<h1>Wood‑Fired. Farm‑Fresh. Unforgettable.</h1>
+				<p>Hand-stretched dough, San Marzano tomatoes, and seasonal toppings baked to blistered perfection.</p>
+				<div class="hero__cta">
+					<a class="btn btn--primary" href="#menu">Explore Menu</a>
+					<a class="btn btn--ghost" href="#order">Order Pickup</a>
+				</div>
+			</div>
+			<a class="skip" href="#menu" aria-label="Skip hero to menu">▼</a>
+		</section>
+
+		<section id="menu" class="section container">
+			<header class="section__header">
+				<h2>Our Pizzas</h2>
+				<p>Classics and seasonals, crafted with slow-fermented dough and fired at 450°C.</p>
+			</header>
+			<div class="grid cards">
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1548365328-8b6db59eae5c?q=80&w=1200&auto=format&fit=crop" alt="Margherita pizza with basil" loading="lazy">
+					<div class="card__body">
+						<h3>Margherita</h3>
+						<p>San Marzano, fior di latte, basil, extra‑virgin olive oil.</p>
+						<div class="card__meta">
+							<span class="price">$12</span>
+							<button class="btn btn--sm" data-item="Margherita">Add</button>
+						</div>
+					</div>
+				</article>
+
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=1200&auto=format&fit=crop" alt="Pepperoni pizza" loading="lazy">
+					<div class="card__body">
+						<h3>Pepperoni</h3>
+						<p>Spicy cup‑and‑char pepperoni, mozzarella, parmesan, oregano.</p>
+						<div class="card__meta">
+							<span class="price">$14</span>
+							<button class="btn btn--sm" data-item="Pepperoni">Add</button>
+						</div>
+					</div>
+				</article>
+
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1506354666786-959d6d497f1a?q=80&w=1200&auto=format&fit=crop" alt="Veggie pizza" loading="lazy">
+					<div class="card__body">
+						<h3>Garden Veg</h3>
+						<p>Zucchini, roasted peppers, red onion, olives, fresh basil.</p>
+						<div class="card__meta">
+							<span class="price">$13</span>
+							<button class="btn btn--sm" data-item="Garden Veg">Add</button>
+						</div>
+					</div>
+				</article>
+
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?q=80&w=1200&auto=format&fit=crop" alt="Truffle mushroom pizza" loading="lazy">
+					<div class="card__body">
+						<h3>Truffle Funghi</h3>
+						<p>Cremini + oyster mushrooms, fontina, thyme, white truffle oil.</p>
+						<div class="card__meta">
+							<span class="price">$16</span>
+							<button class="btn btn--sm" data-item="Truffle Funghi">Add</button>
+						</div>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section id="about" class="section section--alt">
+			<div class="container split">
+				<div class="split__media">
+					<img src="https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?q=80&w=1200&auto=format&fit=crop" alt="Wood-fired oven" loading="lazy">
+				</div>
+				<div class="split__content">
+					<h2>Slow Dough. Fast Fire.</h2>
+					<p>Our dough rests for 48 hours for flavor and digestibility. Each pie bakes in 90 seconds in our 800°F wood oven for a blistered, airy crust.</p>
+					<ul class="list">
+						<li>Locally milled flour</li>
+						<li>Seasonal produce</li>
+						<li>Small‑batch sauces</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section id="order" class="section container">
+			<header class="section__header">
+				<h2>Order Pickup</h2>
+				<p>Call us or swing by. Online ordering coming soon.</p>
+			</header>
+			<form class="order" action="#" onsubmit="event.preventDefault(); alert('Thanks! Your order is being prepared.');">
+				<label>
+					<span>Choose your pizza</span>
+					<select required>
+						<option value="">Select…</option>
+						<option>Margherita</option>
+						<option>Pepperoni</option>
+						<option>Garden Veg</option>
+						<option>Truffle Funghi</option>
+					</select>
+				</label>
+				<label>
+					<span>Your name</span>
+					<input type="text" placeholder="Ada Lovelace" required>
+				</label>
+				<label>
+					<span>Pickup time</span>
+					<input type="time" required>
+				</label>
+				<button class="btn btn--primary" type="submit">Place Order</button>
+			</form>
+		</section>
+
+		<section id="visit" class="section section--tight">
+			<div class="container visit">
+				<div>
+					<h2>Visit Us</h2>
+					<p>123 Hearth Lane, Manila</p>
+					<p>Open Wed–Sun, 11:30–21:00</p>
+					<a class="btn btn--ghost" href="https://maps.google.com" target="_blank" rel="noopener">Get Directions</a>
+				</div>
+				<iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=120.9822%2C14.5995%2C121.0822%2C14.6995&amp;layer=mapnik" ></iframe>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer__inner">
+			<p>© <span id="year"></span> Pangan Pizza • Handcrafted with 🍕 + ❤️</p>
+			<ul class="social">
+				<li><a href="#" aria-label="Instagram">Instagram</a></li>
+				<li><a href="#" aria-label="Facebook">Facebook</a></li>
+				<li><a href="#" aria-label="TikTok">TikTok</a></li>
+			</ul>
+		</div>
+	</footer>
+
+	<script>
+		const yearEl = document.getElementById('year');
+		yearEl.textContent = new Date().getFullYear();
+		const toggle = document.getElementById('navToggle');
+		const links = document.getElementById('navLinks');
+		toggle.addEventListener('click', () => {
+			const expanded = toggle.getAttribute('aria-expanded') === 'true';
+			toggle.setAttribute('aria-expanded', String(!expanded));
+			links.classList.toggle('open');
+		});
+	</script>
+</body>
+</html> 
